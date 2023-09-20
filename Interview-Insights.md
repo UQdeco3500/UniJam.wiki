@@ -10,6 +10,8 @@
 
 ![image](https://github.com/UQdeco3500/UniJam2/assets/88083931/b23b6e55-72e4-4e61-b74c-677155d6304e)
 
+* As per feedback from the tutors, we are going to focus on event/exploration as a domain to address the social and mobile issues within that domain, since there are more of these issues than navigation as a domain.
+
 ## Probe Result
 
 Discussion about the results:
