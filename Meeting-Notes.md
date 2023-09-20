@@ -29,7 +29,7 @@ The main feedback we received was:
 * **Status - completed**
 * **Notes - Based on the initial feedback we all decided that to confirm things we will go ahead with interviewing the students**
 
-Refer to the Interview Page.
+Refer to the [Interview Page](https://github.com/UQdeco3500/UniJam/wiki/Interviews).
 
 
 
