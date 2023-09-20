@@ -2,7 +2,7 @@
 
 ![image](https://github.com/UQdeco3500/UniJam2/assets/88083931/bd98299b-ae95-440d-91e3-9b2c1db5ec78)
 
-##Affinity Diagram
+## Affinity Diagram
 * Data from the interviews were gathered onto miro for their respective questions (individual task)
 * In the meeting, the team had grouped interview data into similar themes (affinity diagram).
 * Split into two major groups - event/exploration and navigation, and within those groups, sub-groups/themes were created to address the key points and insights from the interviews overall. 
