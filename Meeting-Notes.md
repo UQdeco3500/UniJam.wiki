@@ -93,7 +93,7 @@ Stand up expectations - user research and analysis, lo-fi prototype, tested.
 * **Status - completed**
 * **Notes - Almost 10 interviews have been conducted and we are moving towards analysis.**
 
-The interview insights can be seen in the link
+The interview insights can be seen in [here](https://github.com/UQdeco3500/UniJam/wiki/Interview-Insights)
 
 ***
 
@@ -105,7 +105,7 @@ The interview insights can be seen in the link
 
 Data from the interviews were gathered onto miro for their respective questions (individual task)
 
-In the meeting, the team had grouped interview data into similar themes (affinity diagram) shown in the link
+In the meeting, the team had grouped interview data into similar themes (affinity diagram) shown in [here](https://github.com/UQdeco3500/UniJam/wiki/Interview-Insights)
 
 Split into two major groups - event/exploration and navigation, and within those groups, sub-groups/themes were created to address the key points and insights from the interviews overall. 
 
