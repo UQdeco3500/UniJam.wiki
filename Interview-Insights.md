@@ -10,7 +10,7 @@
 
 ![image](https://github.com/UQdeco3500/UniJam2/assets/88083931/b23b6e55-72e4-4e61-b74c-677155d6304e)
 
-##Probe Result
+## Probe Result
 
 Discussion about the results:
 ###  Most people find out about events from friends. What does this mean?:
