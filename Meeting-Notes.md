@@ -31,15 +31,15 @@ The main feedback we received was:
 
 Refer to the [Interview Page](https://github.com/UQdeco3500/UniJam/wiki/Interviews).
 
+***
 
+* **Date - 1 September, 2023**
+* **Course of action - Project Plan**
+* **Task assigned - Rio prepared the project plan**
+* **Status - completed**
+* **Notes - Rio created the project plan, we all had a look on it and agreed to proceed ahead with it**
 
-Date - 1 September, 2023
-Course of action - Project Plan
-Task assigned - Rio prepared the project plan
-Status - completed
-Notes - Rio created the project plan, we all had a look on it and agreed to proceed ahead with it
-
-https://docs.google.com/spreadsheets/d/1hogEXumsZqTXKnNwuvSMJbcOUpMv99hsrQg-wx3oI10/edit#gid=0
+Refer to the Project Plan 
 
 
 Date - 5 September, 2023
