@@ -11,6 +11,19 @@
 ![image](https://github.com/UQdeco3500/UniJam2/assets/88083931/b23b6e55-72e4-4e61-b74c-677155d6304e)
 
 ##Probe Result
+
+Discussion about the results:
+* Most people find out about events from friends. What does this mean?:
+**  People are reliant on their friends or info on social media for events 
+**  So if their friends don’t know about the event, they don’t know about the event
+**  We want to create an opportunity for seamless event discovery → getting users to invite friends, rather than getting invited. 
+**  People want to go where their friends/acquaintances are → allowing users to see where their friends may be?
+* Some people were just walking by and happened to find it, which implies the power of physically seeing what is happening and triggering curiosity. 
+**  Being able to see event atmosphere on the platform will trigger curiosity even if they may not be physically there → more opportunities for discovery than “happened to be walking by”
+* Many people also found out about the event from social media. This implies:
+**  Exposure to information significantly helps in gathering people at events 
+**  However, these have “following” feature, which means many people will not find out about the event if they are not following the community who is holding the event. 
+
 ![WhatsApp Image 2023-09-19 at 14 06 37](https://github.com/UQdeco3500/UniJam2/assets/88083931/ef152980-d5bb-4640-8839-d4cc12cd5a15)
 
 
