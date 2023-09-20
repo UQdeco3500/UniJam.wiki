@@ -39,7 +39,7 @@ Refer to the [Interview Page](https://github.com/UQdeco3500/UniJam/wiki/Intervie
 * **Status - completed**
 * **Notes - Rio created the project plan, we all had a look on it and agreed to proceed ahead with it**
 
-Refer to the Project Plan 
+Refer to the [Project Plan](https://github.com/UQdeco3500/UniJam/wiki/Project-Plan). 
 
 
 Date - 5 September, 2023
