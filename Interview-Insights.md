@@ -28,8 +28,13 @@ Discussion about the results:
 
 ![WhatsApp Image 2023-09-19 at 14 06 37](https://github.com/UQdeco3500/UniJam2/assets/88083931/ef152980-d5bb-4640-8839-d4cc12cd5a15)
 
+## Functional Map
 
 ![image](https://github.com/UQdeco3500/UniJam2/assets/88083931/b42c888e-8d94-43aa-949f-2746424cd729)
 
+There will be two views - list and map; where the list view will display all the factual/informational stuff, and social interactions occur on the map view:
+* The heat map displays the population density, i.e. how many people are in the area 
+* Experience from other people → these may be reactions (emojis) that pop up on the map, and/or posts from the people who are there. → clicking on the location pop up brings up snap shots of the event from various attendees at the event.
+* Clicking on the location will show how many people have “checked-in” at the event (like FB’s check-in feature).
 
 
