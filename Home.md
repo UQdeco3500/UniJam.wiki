@@ -2,10 +2,7 @@ Welcome to the UniJam2 wiki!
 
 The Wiki will show the design process and steps taken to accomplish our project.
 
-### Date - 30 August, 2023
-### Course of action - Presentation by team
-### Status - Completed
-### Notes - Feedback received from tutors and professors
+## The first presentation
 
 The Presentation Slides:
 
