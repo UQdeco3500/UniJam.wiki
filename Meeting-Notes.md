@@ -18,8 +18,8 @@ Format we will use in this document
 * **Notes - Feedback received from tutors and professors**
 
 The main feedback we received was:
-* Try to focus on the event part rather than navigation
-* Why do you want to implement AR instead of a normal map
+1. Try to focus on the event part rather than navigation
+1. Why do you want to implement AR instead of a normal map
 
 ***
 
@@ -41,89 +41,91 @@ Refer to the [Interview Page](https://github.com/UQdeco3500/UniJam/wiki/Intervie
 
 Refer to the [Project Plan Page](https://github.com/UQdeco3500/UniJam/wiki/Project-Plan)
 
+***
 
-Date - 5 September, 2023
-Course of action - Feedback from peer critique and analysis of brief
-Task assigned - 
-Status - completed
-Notes - Shivam did the initial analysis of peer critiques and briefs and came up with few points
+* **Date - 5 September, 2023**
+* **Course of action - Feedback from peer critique and analysis of brief**
+* **Task assigned -**
+* **Status - completed**
+* **Notes - Shivam did the initial analysis of peer critiques and briefs and came up with few points**
 
-There are a few concerns with AR. Why should we use AR, and if we try to implement it, why will target users use it?
-Should we just focus on events rather than going in the direction of navigation and events both?
-We need to add the social aspect, as this part is missing
-We need to define the success factor
-Setup github
-Should we start working on the backend of the project?
+1.  There are a few concerns with AR. Why should we use AR, and if we try to implement it, why will target users use it?
+1.  Should we just focus on events rather than going in the direction of navigation and events both?
+1.  We need to add the social aspect, as this part is missing
+1.  We need to define the success factor
+1.  Setup github
+1.  Should we start working on the backend of the project?
 
+***
 
-Date - 6 September, 2023
-Course of action - Team meeting
-Task assigned - 
-Status - completed
-Notes - We had a team meeting and everyone agreed on the below points
-Things to do - 1. atleast 2 interviews each and analyse the data
-		2. Setup github account 
+* **Date - 6 September, 2023**
+* **Course of action - Team meeting**
+* **Task assigned -**
+* **Status - completed**
+* **Notes - We had a team meeting and everyone agreed on the below points**
+
+Things to do:
+1. atleast 2 interviews each and analyse the data
+1. Setup github account 
 
 Should be done by Sunday 10 September 2023
 
 Once interviews are done, we will analyse the data and try to use a probe.
 Then we can finalise the feats. After that, we can work on the low-fi prototype and do the initial testing.
 
+1. Based on peer feedback and feedback from teaching staff ->
+1. we should focus more on events as a problem space rather than navigation
+1. We don’t want to compete with google maps. 
+1. Why and how are we going to implement AR 
+1. Incorporate heat map or any social functions
+1. Decide on technology based on user research. 
+1. Navigation problems during events 
+1. Users understand events through other users’ interactions with our technology. 
+1. What is our success criteria? Users are able to find out about on-campus events through our system, and are motivated to become involved in them because of our system.
+ 
+Stand up expectations - user research and analysis, lo-fi prototype, tested.
 
+***
 
+* **Date - 11 September, 2023**
+* **Course of action - Team meeting**
+* **Task assigned - Add insights from the users interview in the Miro board.**
+* **Status - completed**
+* **Notes - Almost 10 interviews have been conducted and we are moving towards analysis.**
 
-Based on peer feedback and feedback from teaching staff -> we should focus more on events as a problem space rather than navigation
-We don’t want to compete with google maps. 
-Why and how are we going to implement AR 
-Incorporate heat map or any social functions
-Decide on technology based on user research. 
-Navigation problems during events 
-Users understand events through other users’ interactions with our technology. 
-What is our success criteria? Users are able to find out about on-campus events through our system, and are motivated to become involved in them because of our system. 
-Stand up expectations - user research and analysis, lo-fi prototype, tested. 
-Two interviews each
+The interview insights can be seen in the link
 
-Questions for interview - 
-How do you typically find out about events happening on campus?
-Do you actively get involved in many on-campus events or activities? Why or why not?
-If you don’t get involved in many events, what would motivate you to get involved in these events?
-Any issues finding your way to events, or locating it. 
-If you do get involved in events, what are the motivating factors which support your involvement?
+***
 
+* **Date - 12 September, 2023**
+* **Course of action - Team meeting**
+* **Task assigned - More literature reviews**
+* **Status - completed**
+* **Notes**
 
-
-
-
-Date - 11 September, 2023
-Course of action - Team meeting
-Task assigned - Add insights from the users interview in the Miro board.
-https://miro.com/app/board/uXjVMm46eyo=/?share_link_id=947945679829 
-Status - completed
-Notes - Almost 10 interviews have been conducted and we are moving towards analysis.
-
-
-
-Date - 12 September, 2023
-Course of action - Team meeting
-Task assigned - More literature reviews
-Status - completed
-Notes 
 Data from the interviews were gathered onto miro for their respective questions (individual task)
-In the meeting, the team had grouped interview data into similar themes (affinity diagram).
+
+In the meeting, the team had grouped interview data into similar themes (affinity diagram) shown in the link
+
 Split into two major groups - event/exploration and navigation, and within those groups, sub-groups/themes were created to address the key points and insights from the interviews overall. 
+
 This helped to find potential issues with not many students getting involved in campus events, for example, friends don’t know about events = I don’t know about events; reliant on social media; generally very passive towards involvement in events. How can we motivate users to become more involved? This may be a question we would like to explore further throughout this project.
 
-
-
 As per feedback from the tutors, we are going to focus on event/exploration as a domain to address the social and mobile issues within that domain, since there are more of these issues than navigation as a domain.
- We are yet to come up with a concept, as further research is required in the domain of campus exploration and events, to narrow down the scope of the project to a very specific issue. 
+
+We are yet to come up with a concept, as further research is required in the domain of campus exploration and events, to narrow down the scope of the project to a very specific issue. 
+
 We also want to narrow down the target audience.
-Discuss with tutors in our contact session, for advice on project direction
-Date - 13 September, 2023
-Course of action - Studio
-Task assigned - probe to be conducted on Friday (Shivam and Sharon)
-Status - completed
-Notes 
+
+Discuss with tutors in our contact session, for advice on project direction.
+
+***
+
+* **Date - 13 September, 2023**
+* **Course of action - Studio**
+* **Task assigned - probe to be conducted on Friday (Shivam and Sharon)**
+* **Status - completed**
+* **Notes**
 Decided design intent → we want to increase awareness of events for users to provide them the opportunity to become more involved in events, and not miss opportunities. We want users to connect to each other and feel connected in a community. 
 We discussed unethical situations with our design, and out of those situations, what we take responsibility for and what we cannot take responsibility for in the scope of our project:
 
