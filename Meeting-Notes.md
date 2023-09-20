@@ -1,0 +1,288 @@
+Format we will use in this document
+
+*  **Date**
+*  **Course of action** 
+*  **Task assigned**
+*  **Status**
+*  **Notes**
+*  **Things to do (if needed)**
+
+
+***
+
+
+* **Date - 30 August, 2023**
+* **Course of action - Presentation by team**
+* **Task assigned -  NA**
+* **Status - Completed**
+* **Notes - Feedback received from tutors and professors**
+
+The main feedback we received was:
+* Try to focus on the event part rather than navigation
+* Why do you want to implement AR instead of a normal map
+
+***
+
+* **Date - 31 August, 2023**
+* **Course of action - Prepared interview questions**
+* **Task assigned - everyone**
+* **Status - completed**
+* **Notes - Based on the initial feedback we all decided that to confirm things we will go ahead with interviewing the students**
+
+Refer to the Interview Page.
+
+
+
+Date - 1 September, 2023
+Course of action - Project Plan
+Task assigned - Rio prepared the project plan
+Status - completed
+Notes - Rio created the project plan, we all had a look on it and agreed to proceed ahead with it
+
+https://docs.google.com/spreadsheets/d/1hogEXumsZqTXKnNwuvSMJbcOUpMv99hsrQg-wx3oI10/edit#gid=0
+
+
+Date - 5 September, 2023
+Course of action - Feedback from peer critique and analysis of brief
+Task assigned - 
+Status - completed
+Notes - Shivam did the initial analysis of peer critiques and briefs and came up with few points
+
+There are a few concerns with AR. Why should we use AR, and if we try to implement it, why will target users use it?
+Should we just focus on events rather than going in the direction of navigation and events both?
+We need to add the social aspect, as this part is missing
+We need to define the success factor
+Setup github
+Should we start working on the backend of the project?
+
+
+Date - 6 September, 2023
+Course of action - Team meeting
+Task assigned - 
+Status - completed
+Notes - We had a team meeting and everyone agreed on the below points
+Things to do - 1. atleast 2 interviews each and analyse the data
+		2. Setup github account 
+
+Should be done by Sunday 10 September 2023
+
+Once interviews are done, we will analyse the data and try to use a probe.
+Then we can finalise the feats. After that, we can work on the low-fi prototype and do the initial testing.
+
+
+
+
+Based on peer feedback and feedback from teaching staff -> we should focus more on events as a problem space rather than navigation
+We don’t want to compete with google maps. 
+Why and how are we going to implement AR 
+Incorporate heat map or any social functions
+Decide on technology based on user research. 
+Navigation problems during events 
+Users understand events through other users’ interactions with our technology. 
+What is our success criteria? Users are able to find out about on-campus events through our system, and are motivated to become involved in them because of our system. 
+Stand up expectations - user research and analysis, lo-fi prototype, tested. 
+Two interviews each
+
+Questions for interview - 
+How do you typically find out about events happening on campus?
+Do you actively get involved in many on-campus events or activities? Why or why not?
+If you don’t get involved in many events, what would motivate you to get involved in these events?
+Any issues finding your way to events, or locating it. 
+If you do get involved in events, what are the motivating factors which support your involvement?
+
+
+
+
+
+Date - 11 September, 2023
+Course of action - Team meeting
+Task assigned - Add insights from the users interview in the Miro board.
+https://miro.com/app/board/uXjVMm46eyo=/?share_link_id=947945679829 
+Status - completed
+Notes - Almost 10 interviews have been conducted and we are moving towards analysis.
+
+
+
+Date - 12 September, 2023
+Course of action - Team meeting
+Task assigned - More literature reviews
+Status - completed
+Notes 
+Data from the interviews were gathered onto miro for their respective questions (individual task)
+In the meeting, the team had grouped interview data into similar themes (affinity diagram).
+Split into two major groups - event/exploration and navigation, and within those groups, sub-groups/themes were created to address the key points and insights from the interviews overall. 
+This helped to find potential issues with not many students getting involved in campus events, for example, friends don’t know about events = I don’t know about events; reliant on social media; generally very passive towards involvement in events. How can we motivate users to become more involved? This may be a question we would like to explore further throughout this project.
+
+
+
+As per feedback from the tutors, we are going to focus on event/exploration as a domain to address the social and mobile issues within that domain, since there are more of these issues than navigation as a domain.
+ We are yet to come up with a concept, as further research is required in the domain of campus exploration and events, to narrow down the scope of the project to a very specific issue. 
+We also want to narrow down the target audience.
+Discuss with tutors in our contact session, for advice on project direction
+Date - 13 September, 2023
+Course of action - Studio
+Task assigned - probe to be conducted on Friday (Shivam and Sharon)
+Status - completed
+Notes 
+Decided design intent → we want to increase awareness of events for users to provide them the opportunity to become more involved in events, and not miss opportunities. We want users to connect to each other and feel connected in a community. 
+We discussed unethical situations with our design, and out of those situations, what we take responsibility for and what we cannot take responsibility for in the scope of our project:
+
+
+Advice from Lorna
+Our “app” should provide real-time information and understand where the user’s are, for context awareness (mobile concept)
+Sharing event discovery → Your friends are interested in this event, people are saying this stuff about this event that is happening right now; being able to connect to other users.
+Acknowledge the different characteristics of our users, and acknowledge the different sub-groups within our large group of users. 
+Deliberate intent vs “by chance” involvement in the event → find out from probe on friday.
+Our project could allow for the “serendipitous” experience 
+Important to understand student’s activities on-campus and design for specific people → e.g. some people simply don’t have the time, some people are on-campus all the time regardless of class times, some people only come for classes etc. Who do we want to design for?
+Further research 
+Conduct literature review of on-campus events and exploration
+Conduct a probe on students/staff/visitors in the event on Friday, about whether they came to the event by chance because they were there, or whether they planned to come. 
+
+Next Meeting
+After data collected on Friday, we will conduct a team meeting (maybe over the weekend) to do MOSCOW, plan the UX guidelines and plan for a low-fi prototype to be prepared for the week 9 stand up. 
+Date - 13 September, 2023
+Course of action - Outside Studio
+Task assigned - Literature Review (Rio & Deepanshi)
+Status - Ongoing
+Notes
+
+Papers: https://drive.google.com/drive/folders/1PUpLLt8WPVdXTW5RPcuNodxjh9UZjuzG?usp=sharing 
+The Effectiveness of Social Media Marketing: The Impact of Facebook Status Updates on a Campus Recreation Event (Bayne and Cianfrone, 2013)
+“Students may be overwhelmed with their diverse options for entertainment, extracurricular, and social activities on a college campus or they may simply be unaware of the recreation department offerings”.
+Social media marketing = traditional print-based marketing + word-of-mouth
+“generates electronic word-of-mouth, serves as an outlet for information dissemination, is easy to use, environmentally friendly, and cost-efficient”
+Engaging with consumers 
+Status updates which explain relevant information e.g. location, time, registration
+“In campus recreation, special events are not a regular occurrence, suggesting generating awareness is a critical marketing goal.”
+“Reed (2001) studied the perceptions of the availability of recreational physical activity facilities on a university campus and found students were not aware of a variety of different offerings that were available to them” → many students not aware of what is available to them. 
+Emotional interest to participate. 
+Awareness + interest != consumption
+Exposure to Facebook status and messages did statistically significantly improve awareness; however did not actually increase awareness. → To achieve even higher awareness, more and constant updates may be necessary. 
+Exposure to information is important to create awareness
+Negative feelings towards repetitive messages, and could cause participants to become uninterested in event 
+Too much exposure can reduce positive effect
+Behavior and consumption is difficult to influence 
+We do not want to attempt to force them to change their behaviour, we want to give them more opportunities through increased awareness and matched interest.
+
+Situation-Aware Adaptive Recommendation to Assist Mobile Users in a Campus Environment (Bouzeghoub, Do and Wives, 2009)
+Show only information the user needs, since too much information can overload the user and she/he will find the system useless
+Take into account the user context, and is aware of his/her localisation, activities and availability. 
+Allows the system to be autonomous, and show information more relevant to the user on each situation. 
+“...intelligent applications to assist users in a decision-making process where they want to choose one item among the potentially overwhelming set of alternative products or services.” 
+“...give advice about products, information or services users might be interested in”
+Don’t confuse user with too many recommendations
+Recommendation based on user location, user profile (preferences, competences, interests) and one user agenda (activities, time interval, availability).
+Map → user is always in the centre of the interface, and system shows nearby resources and relevant information
+Not the intention to show the exact location, but the idea is to show the presence, the importance (or priority), and the relative position of relevant resources present in the environment, in relation to the current user location. 
+Not necessary to show exact location if purpose is presence.
+Colour coding to show availability 
+Highlighting to draw users’ attention and avoid information overload.
+Size of elements changing in relation to their relative distance → use can identify proximity of resource 
+Autonomous system → user does not have to ask for information. 
+
+
+Challenge: Ubiquitous Location-Aware Computing and the “Place Lab” Initiative (Schilit et al., 2003)
+
+Connecting Users with Similar Interests via Tag Network Inference (Wang, Liu and Fan, n/a)
+
+
+
+
+Date - 14 September, 2023
+Course of action - Lecture Loggable
+Task assigned - 
+Status - Ongoing
+
+What do you want to learn about your domain through evaluation in these early stages of your project?
+How to create a balance in the amount of information displayed to users?
+In-app experiences and interactions which may positively increase awareness about campus events?
+The layout and design of the application is intuitive, simple, and motivating to use?
+Effectiveness of design of in-app user tasks?
+
+
+What method/s might you adapt to do so and how?
+Design walkthroughs --> with a design of the application screens and a scenario, we would like to take users through a series of expected interactions and ask for feedback regarding design, and their thoughts on the intended experience.
+Think Aloud --> with a low-fidelity prototype of the applications screens and some interactions implemented, we would like to understand user’s thoughts about their in-app experience and interactions, regarding design, layout and complexity.
+AttrakDiff Questionnaire --> Our goal is to increase awareness of events, but many may not have much consciousness towards events, perhaps missing some opportunities. In this case, we want to create a motivation to open the application, thus want to test the usability and attractiveness of our application. The questions may be altered to match the context of the application.
+
+Date - 14 September, 2023
+Course of action - Studio
+Task assigned - Scenario Development
+Status - Ongoing
+
+Date - 18 September, 2023
+Course of action - Meeting
+Task assigned - Analysis and Planning  (Shivam)
+Status - Completed
+Notes:
+
+Results from cultural probe:
+
+
+Discussion about the results:
+Most people find out about events from friends. What does this mean?:
+People are reliant on their friends or info on social media for events 
+So if their friends don’t know about the event, they don’t know about the event
+We want to create an opportunity for seamless event discovery → getting users to invite friends, rather than getting invited. 
+People want to go where their friends/acquaintances are → allowing users to see where their friends may be?
+Some people were just walking by and happened to find it, which implies the power of physically seeing what is happening and triggering curiosity. 
+Being able to see event atmosphere on the platform will trigger curiosity even if they may not be physically there → more opportunities for discovery than “happened to be walking by”
+Many people also found out about the event from social media. This implies:
+Exposure to information significantly helps in gathering people at events 
+However, these have “following” feature, which means many people will not find out about the event if they are not following the community who is holding the event. 
+Date - 19 September, 2023
+Course of action - Meeting
+Task assigned - Brainstorming Features and Functional Mapping (Team)
+Status - Ongoing
+Notes:
+
+Application Features
+Nearby events
+Attendees
+Upcoming events, including whats on today
+Experience from other people
+Find events based on interest
+
+Functional Map
+There will be two views - list and map; where the list view will display all the factual/informational stuff, and social interactions occur on the map view:
+The heat map displays the population density, i.e. how many people are in the area 
+Experience from other people → these may be reactions (emojis) that pop up on the map, and/or posts from the people who are there. → clicking on the location pop up brings up snap shots of the event from various attendees at the event.
+Clicking on the location will show how many people have “checked-in” at the event (like FB’s check-in feature).
+
+
+
+Assigned Tasks:
+
+Low-fidelity prototype → Sharon
+Personas → Deepanshi and Rio
+Scenario Development → Shivam
+Logging → Mihir 
+Date - 19 September, 2023
+Course of action - Individual Work
+Task assigned - Persona (Rio, Deepanshi)
+Status - Ongoing
+Notes:
+
+In the meeting, we decided we will create two personas. Assuming that our users have time to attend events on campus; regarding event involvement, we believed there would be two types of users: those who actively seek events and attend them, and those who go if they want to or go if they feel like it, or go if it is happening when they feel like it, or their friends invited them (passive users). 
+
+Personas created in Figma (using template given in Figma):
+https://www.figma.com/file/tQFTcdShSDR80it8Jb6Dcs/Persona?type=design&node-id=0%3A1&mode=design&t=ROn3Cuq9zFa697ej-1 
+
+Type 1: Passive people → those who don’t actively seek events
+
+
+Persona developed based off user research who may potentially use our app: 
+User research showed that a lot of students are very active in their first year in campus involvement, but gradually get less active as they get busier and get used to the environment
+These people go to events if they happen to know about it and catch their interest; or their friends invite them to go with them. 
+They usually find out about events from social media or friends. 
+Many users value convenience in terms of time and location, and seem to like events which give certain experiences such as fun activities, prizes, incentives
+A lot of people also said that they often find out about events after it finishes, and they miss potentially fun and new experiences because they didn’t know about it earlier. 
+
+Date - 19 September, 2023
+Course of action - Individual Work
+Task assigned - Functional map (Sharon)
+Status - Ongoing
+
+
+Notes:
