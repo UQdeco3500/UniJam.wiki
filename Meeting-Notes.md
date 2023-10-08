@@ -143,128 +143,142 @@ Conduct a probe on students/staff/visitors in the event on Friday, about whether
 
 Next Meeting
 After data collected on Friday, we will conduct a team meeting (maybe over the weekend) to do MOSCOW, plan the UX guidelines and plan for a low-fi prototype to be prepared for the week 9 stand up. 
-Date - 13 September, 2023
-Course of action - Outside Studio
-Task assigned - Literature Review (Rio & Deepanshi)
-Status - Ongoing
-Notes
+
+
+***
+
+* **Date - 13 September, 2023**
+* **Course of action - Outside Studio**
+* **Task assigned - Literature Review (Rio & Deepanshi)**
+* **Status - Ongoing**
+* **Notes**
 
 Papers: https://drive.google.com/drive/folders/1PUpLLt8WPVdXTW5RPcuNodxjh9UZjuzG?usp=sharing 
-The Effectiveness of Social Media Marketing: The Impact of Facebook Status Updates on a Campus Recreation Event (Bayne and Cianfrone, 2013)
-“Students may be overwhelmed with their diverse options for entertainment, extracurricular, and social activities on a college campus or they may simply be unaware of the recreation department offerings”.
-Social media marketing = traditional print-based marketing + word-of-mouth
-“generates electronic word-of-mouth, serves as an outlet for information dissemination, is easy to use, environmentally friendly, and cost-efficient”
-Engaging with consumers 
-Status updates which explain relevant information e.g. location, time, registration
-“In campus recreation, special events are not a regular occurrence, suggesting generating awareness is a critical marketing goal.”
-“Reed (2001) studied the perceptions of the availability of recreational physical activity facilities on a university campus and found students were not aware of a variety of different offerings that were available to them” → many students not aware of what is available to them. 
-Emotional interest to participate. 
-Awareness + interest != consumption
-Exposure to Facebook status and messages did statistically significantly improve awareness; however did not actually increase awareness. → To achieve even higher awareness, more and constant updates may be necessary. 
-Exposure to information is important to create awareness
-Negative feelings towards repetitive messages, and could cause participants to become uninterested in event 
-Too much exposure can reduce positive effect
-Behavior and consumption is difficult to influence 
-We do not want to attempt to force them to change their behaviour, we want to give them more opportunities through increased awareness and matched interest.
+**The Effectiveness of Social Media Marketing: The Impact of Facebook Status Updates on a Campus Recreation Event (Bayne and Cianfrone, 2013)**
+* “Students may be overwhelmed with their diverse options for entertainment, extracurricular, and social activities on a college campus or they may simply be unaware of the recreation department offerings”.
+* Social media marketing = traditional print-based marketing + word-of-mouth
+* “generates electronic word-of-mouth, serves as an outlet for information dissemination, is easy to use, environmentally friendly, and cost-efficient”
+* Engaging with consumers 
+* Status updates which explain relevant information e.g. location, time, registration
+* “In campus recreation, special events are not a regular occurrence, suggesting generating awareness is a critical marketing goal.”
+* “Reed (2001) studied the perceptions of the availability of recreational physical activity facilities on a university campus and found students were not aware of a variety of different offerings that were available to them” → many students not aware of what is available to them. 
+* Emotional interest to participate. 
+* Awareness + interest != consumption
+* Exposure to Facebook status and messages did statistically significantly improve awareness; however did not actually increase awareness. → To achieve even higher awareness, more and constant updates may be necessary. 
+* Exposure to information is important to create awareness
+* Negative feelings towards repetitive messages, and could cause participants to become uninterested in event 
+* Too much exposure can reduce positive effect
+* Behavior and consumption is difficult to influence 
+* We do not want to attempt to force them to change their behaviour, we want to give them more opportunities through increased awareness and matched interest.
 
-Situation-Aware Adaptive Recommendation to Assist Mobile Users in a Campus Environment (Bouzeghoub, Do and Wives, 2009)
-Show only information the user needs, since too much information can overload the user and she/he will find the system useless
-Take into account the user context, and is aware of his/her localisation, activities and availability. 
-Allows the system to be autonomous, and show information more relevant to the user on each situation. 
-“...intelligent applications to assist users in a decision-making process where they want to choose one item among the potentially overwhelming set of alternative products or services.” 
-“...give advice about products, information or services users might be interested in”
-Don’t confuse user with too many recommendations
-Recommendation based on user location, user profile (preferences, competences, interests) and one user agenda (activities, time interval, availability).
-Map → user is always in the centre of the interface, and system shows nearby resources and relevant information
-Not the intention to show the exact location, but the idea is to show the presence, the importance (or priority), and the relative position of relevant resources present in the environment, in relation to the current user location. 
-Not necessary to show exact location if purpose is presence.
-Colour coding to show availability 
-Highlighting to draw users’ attention and avoid information overload.
-Size of elements changing in relation to their relative distance → use can identify proximity of resource 
-Autonomous system → user does not have to ask for information. 
-
-
-Challenge: Ubiquitous Location-Aware Computing and the “Place Lab” Initiative (Schilit et al., 2003)
-
-Connecting Users with Similar Interests via Tag Network Inference (Wang, Liu and Fan, n/a)
+**Situation-Aware Adaptive Recommendation to Assist Mobile Users in a Campus Environment (Bouzeghoub, Do and Wives, 2009)**
+* Show only information the user needs, since too much information can overload the user and she/he will find the system useless
+* Take into account the user context, and is aware of his/her localisation, activities and availability. 
+* Allows the system to be autonomous, and show information more relevant to the user on each situation. 
+* “...intelligent applications to assist users in a decision-making process where they want to choose one item among the potentially overwhelming set of alternative products or services.” 
+* “...give advice about products, information or services users might be interested in”
+* Don’t confuse user with too many recommendations
+* Recommendation based on user location, user profile (preferences, competences, interests) and one user agenda (activities, time interval, availability).
+* Map → user is always in the centre of the interface, and system shows nearby resources and relevant information
+* Not the intention to show the exact location, but the idea is to show the presence, the importance (or priority), and the relative position of relevant resources present in the environment, in relation to the current user location. 
+* Not necessary to show exact location if purpose is presence.
+* Colour coding to show availability 
+* Highlighting to draw users’ attention and avoid information overload.
+* Size of elements changing in relation to their relative distance → use can identify proximity of resource 
+* Autonomous system → user does not have to ask for information. 
 
 
+***
 
 
-Date - 14 September, 2023
-Course of action - Lecture Loggable
-Task assigned - 
-Status - Ongoing
+* **Date - 14 September, 2023**
+* **Course of action - Lecture Loggable**
+* **Task assigned - **
+* **Status - Ongoing**
 
-What do you want to learn about your domain through evaluation in these early stages of your project?
-How to create a balance in the amount of information displayed to users?
-In-app experiences and interactions which may positively increase awareness about campus events?
-The layout and design of the application is intuitive, simple, and motivating to use?
-Effectiveness of design of in-app user tasks?
+* What do you want to learn about your domain through evaluation in these early stages of your project?
+* How to create a balance in the amount of information displayed to users?
+* In-app experiences and interactions which may positively increase awareness about campus events?
+* The layout and design of the application is intuitive, simple, and motivating to use?
+* Effectiveness of design of in-app user tasks?
 
-
-What method/s might you adapt to do so and how?
-Design walkthroughs --> with a design of the application screens and a scenario, we would like to take users through a series of expected interactions and ask for feedback regarding design, and their thoughts on the intended experience.
-Think Aloud --> with a low-fidelity prototype of the applications screens and some interactions implemented, we would like to understand user’s thoughts about their in-app experience and interactions, regarding design, layout and complexity.
-AttrakDiff Questionnaire --> Our goal is to increase awareness of events, but many may not have much consciousness towards events, perhaps missing some opportunities. In this case, we want to create a motivation to open the application, thus want to test the usability and attractiveness of our application. The questions may be altered to match the context of the application.
-
-Date - 14 September, 2023
-Course of action - Studio
-Task assigned - Scenario Development
-Status - Ongoing
-
-Date - 18 September, 2023
-Course of action - Meeting
-Task assigned - Analysis and Planning  (Shivam)
-Status - Completed
-Notes:
-
-Results from cultural probe:
+**What method/s might you adapt to do so and how?**
+* Design walkthroughs --> with a design of the application screens and a scenario, we would like to take users through a series of expected interactions and ask for feedback regarding design, and their thoughts on the intended experience.
+* Think Aloud --> with a low-fidelity prototype of the applications screens and some interactions implemented, we would like to understand user’s thoughts about their in-app experience and interactions, regarding design, layout and complexity.
+* AttrakDiff Questionnaire --> Our goal is to increase awareness of events, but many may not have much consciousness towards events, perhaps missing some opportunities. In this case, we want to create a motivation to open the application, thus want to test the usability and attractiveness of our application. The questions may be altered to match the context of the application.
 
 
-Discussion about the results:
-Most people find out about events from friends. What does this mean?:
-People are reliant on their friends or info on social media for events 
-So if their friends don’t know about the event, they don’t know about the event
-We want to create an opportunity for seamless event discovery → getting users to invite friends, rather than getting invited. 
-People want to go where their friends/acquaintances are → allowing users to see where their friends may be?
-Some people were just walking by and happened to find it, which implies the power of physically seeing what is happening and triggering curiosity. 
-Being able to see event atmosphere on the platform will trigger curiosity even if they may not be physically there → more opportunities for discovery than “happened to be walking by”
-Many people also found out about the event from social media. This implies:
-Exposure to information significantly helps in gathering people at events 
-However, these have “following” feature, which means many people will not find out about the event if they are not following the community who is holding the event. 
-Date - 19 September, 2023
-Course of action - Meeting
-Task assigned - Brainstorming Features and Functional Mapping (Team)
-Status - Ongoing
-Notes:
+***
 
-Application Features
-Nearby events
-Attendees
-Upcoming events, including whats on today
-Experience from other people
-Find events based on interest
+* **Date - 14 September, 2023**
+* **Course of action - Studio**
+* **Task assigned - Scenario Development**
+* **Status - Ongoing**
 
-Functional Map
-There will be two views - list and map; where the list view will display all the factual/informational stuff, and social interactions occur on the map view:
-The heat map displays the population density, i.e. how many people are in the area 
-Experience from other people → these may be reactions (emojis) that pop up on the map, and/or posts from the people who are there. → clicking on the location pop up brings up snap shots of the event from various attendees at the event.
-Clicking on the location will show how many people have “checked-in” at the event (like FB’s check-in feature).
+![Screen Shot 2023-10-08 at 23 27 31](https://github.com/UQdeco3500/UniJam/assets/91102176/5f530518-5089-4712-9d2b-392f10a5120f)
+
+***
 
 
+*** Date - 18 September, 2023**
+*** Course of action - Meeting**
+*** Task assigned - Analysis and Planning  (Shivam)**
+*** Status - Completed**
+*** Notes:**
 
-Assigned Tasks:
+**Results from cultural probe:**
+
+![Screen Shot 2023-10-08 at 23 28 14](https://github.com/UQdeco3500/UniJam/assets/91102176/8727d3e4-c0d2-42a7-baa3-1be082ed2e0f)
+
+**Discussion about the results:**
+* Most people find out about events from friends. What does this mean?:
+* People are reliant on their friends or info on social media for events 
+* So if their friends don’t know about the event, they don’t know about the event
+* We want to create an opportunity for seamless event discovery → getting users to invite friends, rather than getting invited. 
+* People want to go where their friends/acquaintances are → allowing users to see where their friends may be?
+* Some people were just walking by and happened to find it, which implies the power of physically seeing what is happening and triggering curiosity. 
+* Being able to see event atmosphere on the platform will trigger curiosity even if they may not be physically there → more opportunities for discovery than “happened to be walking by”
+* Many people also found out about the event from social media. This implies:
+* Exposure to information significantly helps in gathering people at events 
+* However, these have “following” feature, which means many people will not find out about the event if they are not following the community who is holding the event. 
+
+
+***
+
+*** Date - 19 September, 2023**
+*** Course of action - Meeting**
+*** Task assigned - Brainstorming Features and Functional Mapping (Team)**
+*** Status - Ongoing**
+*** Notes:**
+
+**Application Features**
+* Nearby events
+* Attendees
+* Upcoming events, including whats on today
+* Experience from other people
+* Find events based on interest
+
+**Functional Map**
+* There will be two views - list and map; where the list view will display all the factual/informational stuff, and social interactions occur on the map view:
+* The heat map displays the population density, i.e. how many people are in the area 
+* Experience from other people → these may be reactions (emojis) that pop up on the map, and/or posts from the people who are there. → clicking on the location pop up brings up snap shots of the event from various attendees at the event.
+* Clicking on the location will show how many people have “checked-in” at the event (like FB’s check-in feature).
+
+
+**Assigned Tasks:**
 
 Low-fidelity prototype → Sharon
 Personas → Deepanshi and Rio
 Scenario Development → Shivam
 Logging → Mihir 
-Date - 19 September, 2023
-Course of action - Individual Work
-Task assigned - Persona (Rio, Deepanshi)
-Status - Ongoing
-Notes:
+
+***
+
+* **Date - 19 September, 2023**
+* **Course of action - Individual Work**
+* **Task assigned - Persona (Rio, Deepanshi)**
+* **Status - Ongoing**
+* **Notes:**
 
 In the meeting, we decided we will create two personas. Assuming that our users have time to attend events on campus; regarding event involvement, we believed there would be two types of users: those who actively seek events and attend them, and those who go if they want to or go if they feel like it, or go if it is happening when they feel like it, or their friends invited them (passive users). 
 
@@ -281,10 +295,76 @@ They usually find out about events from social media or friends.
 Many users value convenience in terms of time and location, and seem to like events which give certain experiences such as fun activities, prizes, incentives
 A lot of people also said that they often find out about events after it finishes, and they miss potentially fun and new experiences because they didn’t know about it earlier. 
 
-Date - 19 September, 2023
-Course of action - Individual Work
-Task assigned - Functional map (Sharon)
-Status - Ongoing
+***
+
+* **Date - 21 September, 2023**
+* **Course of action - In-Studio**
+* **Task assigned - Low-Fidelity User Testing**
+* **Status - Completed**
+* **Notes:**
+
+* Facilitator: Deepanshi, Shivam, Mihir
+* Recorder: Sharon
+* Observer/Note taker: Rio
+
+Refer to [Low-Fidelity Prototype Testing](https://github.com/UQdeco3500/UniJam/wiki/Low%E2%80%90Fidelity-Prototype-Testing)
+
+***
+
+* **Date - 27 September, 2023**
+* **Course of action - Mid-sem break**
+* **Task assigned - Low-Fidelity User Test Results Analysis**
+* **Status - Completed**
+* **Notes:**
 
 
-Notes:
+***
+
+* **Date - 5 October, 2023**
+* **Course of action - In-Studio**
+* **Task assigned - Medium Fidelity Prototyping**
+* **Status - Ongoing**
+* **Notes:**
+
+**Notes from Discussion with Ben**
+
+**Decisions**
+* We will not incorporate the photo sharing feature, as Instagram and other social media already does this. 
+* We will allow users to be able to select preferences of events, so users can see slightly personalised content.
+* Users can connect with their friends by signing up with their social media accounts. Be able to see what events their friends are at or may be going to. 
+
+**Revised Screens**
+* Sign Up page
+* Main Page
+* Map View
+(Current Events, Heat Map, Upcoming Events)
+* Preference Pages
+* Event Details Pop up
+
+**Revised Functionalities**
+* Connect to Instagram
+* Sharing event
+* Notification(recommendation)
+* Upcoming event and current event
+* Heat map of events in location (present and future)
+* Mutual friends(who is going to event)
+* Preference set up
+
+
+***
+
+* **Date - 7 October, 2023**
+* **Course of action - Outside Studio**
+* **Task assigned - Creating application frame in codepen (Sharon)**
+* **Status - Completed**
+* **Notes:**
+
+We will begin developing the application in a website. Considering the amount of time remaining, we have decided to develop a website to develop our proof of concept. 
+
+The iphone frame, and basic layout of the application was coded on codepen; so that members can use it as a template to create content in the screen. [Codepen Link Here](https://codepen.io/sharonwu820519/pen/gOZZpYv).
+
+![Screen Shot 2023-10-08 at 23 56 00](https://github.com/UQdeco3500/UniJam/assets/91102176/8f03e245-3cc5-46b8-acb6-c507393a2ba0)
+
+
+***
+
