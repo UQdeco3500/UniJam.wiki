@@ -297,6 +297,16 @@ A lot of people also said that they often find out about events after it finishe
 
 ***
 
+* **Date - 19 September, 2023**
+* **Course of action - Individual Work**
+* **Task assigned - Functional map (Sharon)**
+* **Status - Completed**
+
+![Screen Shot 2023-10-10 at 22 49 15](https://github.com/UQdeco3500/UniJam/assets/91102176/85a8597f-cc0a-4512-a410-79cd40859e30)
+
+***
+
+
 * **Date - 21 September, 2023**
 * **Course of action - In-Studio**
 * **Task assigned - Low-Fidelity User Testing**
