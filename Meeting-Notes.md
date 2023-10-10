@@ -360,6 +360,9 @@ Refer to [Low-Fidelity Prototype Testing](https://github.com/UQdeco3500/UniJam/w
 * Mutual friends(who is going to event)
 * Preference set up
 
+Prototype being created in [Figma](https://www.figma.com/file/I4JuWtPzKA46gmp1fmZCQx/7861?type=design&node-id=8-2&mode=design&t=3WypF957MT8Upe0I-0)
+
+![Screen Shot 2023-10-10 at 23 00 48](https://github.com/UQdeco3500/UniJam/assets/91102176/4fd5fec8-3c2e-456d-87d8-be87ea760ff0)
 
 ***
 
