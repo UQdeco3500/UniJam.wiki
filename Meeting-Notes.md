@@ -403,10 +403,10 @@ P3/M/23 | 6sec | 11 sec | 6 sec | 35 sec
 
 ***
 
-Date - 09 October, 2023
-Course of action - Development
-Task assigned - Implement screens in the form of website 
-Status - Ongoing
+* **Date - 09 October, 2023**
+* **Course of action - Development**
+* **Task assigned - Implement screens in the form of website **
+* **Status - Ongoing**
 
 We are currently beginning to develop the skeleton of our mobile application in the form of a website. 
 Based off our medium fidelity prototype, we are hard coding the application layout. Currently (as of October 10), no functionality is in place including navigation. A mock map screen with dummy heat map data have been coded, as well as the sign up page. These have been pushed to our github repo. 
