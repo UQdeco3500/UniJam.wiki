@@ -2,6 +2,9 @@ Welcome to the UniJam2 wiki!
 
 The Wiki will show the design process and steps taken to accomplish our project.
 
+## Our Application "UQ Navi"
+Goal: The goal of our application is to make students/staff of UQ more aware of the events that are going around on campus. Users can see what events their friends are attending (or thinking of attending), receive notifications of events users may be interested in (from preferences and events users' friends are attending).  
+
 ## The first presentation
 
 The Presentation Slides:
