@@ -5,3 +5,5 @@ With the medium fidelity prototyping being completed in early week 11, developme
 The google maps API has been used to implement the map feature of our application. To create a location-aware system, we have used HTML's [Geolocation](https://developers.google.com/maps/documentation/javascript/geolocation). The heat map will be created using Google Maps' [HeatmapLayer class](https://developers.google.com/maps/documentation/javascript/examples/layer-heatmap) class. In displaying the heatmap, dummy data of the population density will be passed in, to represent the popularity of a current or upcoming event on campus in the application.
 
 ![Screen Shot 2023-10-10 at 22 58 28](https://github.com/UQdeco3500/UniJam/assets/91102176/d64d69cc-227e-4110-bcdd-91eade72ae37)
+
+# List View 
