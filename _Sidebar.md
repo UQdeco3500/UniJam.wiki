@@ -1,19 +1,11 @@
 ### Design Process
 ***
-Research
+* Research
+* Analysis & Planning
+* Design
+* Prototype
+* Testing
 
-* 
-Analysis & Planning
 
-* 
-Design
-
-* 
-Prototype
-
-* 
-Testing
-
-* 
 
 
