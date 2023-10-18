@@ -5,8 +5,6 @@
 * Design
 * Prototype
 * Testing
-
-
 * Other
 
 
