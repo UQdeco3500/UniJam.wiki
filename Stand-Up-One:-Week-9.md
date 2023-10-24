@@ -7,3 +7,5 @@
 # Cultural Probe
 
 # Findings & Affinity Diagram
+
+# Appendix
