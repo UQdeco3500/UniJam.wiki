@@ -1,25 +1,37 @@
-# 1. Introduction
-## 1.1 Design Proposal
-## 1.2 Ethical Considerations
+# Design Process Overview
+
+• Process: how did you tackle this problem? Use images and extended captions to explain 
+the design process and how your ideas evolved. Mention any limitations and relevant 
+theory. 
+• Include a list of who did what in the project. 
 
 
-# 2. Stand-up One
-## 2.1 Literature Review
-## 2.2 Interviews
-## 2.3 Observation
-## 2.4 Cultural Fiesta Probe
-## 2.5 Findings
-
-# 3. Stand-up Two
-## 3.1 Low Fidelity
-## 
-
-# 4. Stand-up Three
+## Conference poster & Promotional Material
+Poster link
+Flyer link
+Exhibition picture
 
 
-# Appendix
-## Interview users
-## Low Fidelity users
-## Medium Fidelity users
-## Final Proof of Concept users
+
+## Proof of Concept 
+link to file:
+Steps to use and deploy the prototype
+
+
+
+## Project Summary
+### Initial Problem Space
+### New Direction
+### Target Audience
+### Final Statement 
+
+
+## Design Process
+### Future Direction 
+
+## Role & Responsibility
+
+
+
+
 
