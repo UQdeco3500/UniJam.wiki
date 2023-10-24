@@ -4,7 +4,7 @@
 ## Affinity Diagram and Information Architectural 
 
 # Prototype
-## Low Fidelity Prototype (paper prototype)
+## Low Fidelity Prototype (Paper Prototype)
 ### Testing
 
 ## Mid Fidelity Prototype (Figma)
