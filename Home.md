@@ -24,8 +24,11 @@ Steps to use and deploy the prototype
 ### Future Direction 
 
 ## Role & Responsibility
-
-
+* **Shivam Shipankar** -
+* **Yu-Hsuen Wu** -
+* **Deepanshi Chauhan** - 
+* **Rio Tanabe** -
+* **Mihir Shah** -
 
 
 
