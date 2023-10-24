@@ -4,6 +4,6 @@
 
 # Observation
 
-# Cultural Fiesta Probe
+# Cultural Probe
 
-# Findings
+# Findings & Affinity Diagram
