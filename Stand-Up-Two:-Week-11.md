@@ -1,7 +1,7 @@
 # Ideation Methods
 
 ## Brainstorming 
-## Affinity Diagram and Information Architectural 
+## Information Architectural 
 
 # Prototype
 ## Low Fidelity Prototype (Paper Prototype)
