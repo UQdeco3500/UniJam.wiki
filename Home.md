@@ -1,8 +1,5 @@
 # Design Process Overview
 
-• Include a list of who did what in the project. 
-
-
 ## Conference poster & Promotional Material
 Poster link
 Flyer link
