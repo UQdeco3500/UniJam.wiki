@@ -1,6 +1,6 @@
 # 1. Introduction
 ## 1.1 Design Proposal
-## 1.2 New Direction
+## 1.2 Ethical Considerations
 
 
 # Stand-up One
@@ -12,5 +12,9 @@
 # Stand-up Three
 
 
-# Ethical Considerations
+# Appendix
+## Interview users
+## Low Fidelity users
+## Medium Fidelity users
+## Final Proof of Concept users
 
