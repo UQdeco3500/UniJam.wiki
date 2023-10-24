@@ -3,13 +3,13 @@
 ## 1.2 Ethical Considerations
 
 
-# Stand-up One
+# 2. Stand-up One
 
 
-# Stand-up Two
+# 3. Stand-up Two
 
 
-# Stand-up Three
+# 4. Stand-up Three
 
 
 # Appendix
