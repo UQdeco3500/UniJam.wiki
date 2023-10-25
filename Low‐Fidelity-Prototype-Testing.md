@@ -16,6 +16,7 @@ Observation and interview notes were taken by the observer, to note users' body 
 
 ## Results 
 ### User 1
+
 **Observation**
 * See whats going on, whose doing the events, date, filter feature → “what’s on today” doesn’t communicate it’s like a for you page. Maybe have What’s on Today more like a title. 
 * Seems a bit confused what to do
