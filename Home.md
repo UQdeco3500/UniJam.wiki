@@ -25,11 +25,11 @@ After getting feedback from the tutors on our initial proposal and doing further
 ### Future Direction 
 
 ## Role & Responsibility
-* **Shivam Shipankar** -
-* **Yu-Hsuen Wu** -
-* **Deepanshi Chauhan** - 
-* **Rio Tanabe** -
-* **Mihir Shah** -
+* **Shivam Shipankar** - Leader and UX Design and Testing
+* **Yu-Hsuen Wu** - UX Design and Prototype Development
+* **Deepanshi Chauhan** - UX Design and Prototype Development 
+* **Rio Tanabe** - UX Design and Prototype Development
+* **Mihir Shah** - UX Design and Testing
 
 
 
