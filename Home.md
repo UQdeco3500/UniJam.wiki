@@ -12,7 +12,7 @@
 Steps to use and deploy the prototype  (this is in the readme file)
 * link to the page where the prototype is explained. 
 
-## Project Summary
+## Pre-Project Summary
 ### Initial Problem Space
 Navigation in UQ is challenging with vibrant events, countless pathways, and buildings as far as the eye can see. For newcomers, especially during significant events like the recent Open Day and Careers Expo, navigating this massive space can be overwhelming. While there are tools available, from traditional maps and signs to digital resources like Google Maps and UQ Maps. However, there are gaps. For instance, while Google Maps may lead you to a building, but in some circumstances, you might want to know about the details of the building, such as the specific class location but it does not show. Also, it won't inform you about any pop-up events nearby.
  
@@ -34,6 +34,17 @@ The concept is to provide a social and mobile solution for event exploration for
 
 
 ## Design Process
+
+### Domain Exploration
+
+### Ideation
+
+### Low Fidelity Prototype
+
+### Medium Fidelity Prototype
+
+### Proof of Concept 
+
 ### Future Direction 
 
 ## Role & Responsibility
