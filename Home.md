@@ -8,11 +8,9 @@
 
 
 ## Proof of Concept 
-* link to prototype:
 
-Steps to use and deploy the prototype
-
-
+Steps to use and deploy the prototype  (this is in the readme file)
+* link to the page where the prototype is explained. 
 
 ## Project Summary
 ### Initial Problem Space
