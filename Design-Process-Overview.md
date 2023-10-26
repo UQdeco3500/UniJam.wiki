@@ -38,17 +38,11 @@ The concept is to provide a social and mobile solution for event exploration for
 
 ## Design Process
 
-### Domain Exploration
+Domain Exploration, Ideation, Low Fidelity Prototype --> [week 9 standup](https://github.com/UQdeco3500/UniJam/wiki/Stand-Up-One:-Week-9)
 
-### Ideation
+Medium Fidelity Prototype --> [week 11 standup](https://github.com/UQdeco3500/UniJam/wiki/Stand-Up-Two:-Week-11)
 
-### Low Fidelity Prototype
-
-### Medium Fidelity Prototype
-
-### Proof of Concept 
-
-### Future Direction 
+Proof of Concept -->  [week 13 Trade Show ](https://github.com/UQdeco3500/UniJam/wiki/Tradeshow:-Week-13)
 
 ## Role & Responsibility
 * **Shivam Shipankar** - Leader and UX Design and Testing
