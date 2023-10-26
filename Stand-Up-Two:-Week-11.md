@@ -30,7 +30,7 @@ Persona developed based off user research who may potentially use our app:
 
 ![image](https://github.com/UQdeco3500/UniJam/assets/88083931/a247e783-73eb-4678-9f3b-0f272c4eeaeb)
 
-##Scenario
+## Scenario
 
 Rachel, an ambitious PhD candidate and economics professor in her mid-30s at the University of Queensland, She usually spends most of the day either doing her research or teaching, which makes her daily routine saturated. In a world dominated by social media, she recognises she doesn't have much free time and likes to save it by keeping the use of social media very low. To keep herself productive, she likes to take a small break in between her work and explore different events and areas on campus. As she is not an active social media user, she relies on her colleagues for information about the events.
 
