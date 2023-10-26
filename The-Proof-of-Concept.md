@@ -3,7 +3,7 @@ The proof of concept was developed as a website application, where most function
 
 The purpose of the development of the proof of concept was to be able to provide users with a high quality user journey, which would closely represent how it would be used when the application is made into an actual product. From the evaluations conducted with the proof of concept, the team aimed to answer the question "to what extent does the application affect users' involvement in events?" In order to answer this question, we conducted a design walkthrough of the user journey and post-testing interviews which asked questions such as: "which event were you most interested in?" and "What features of the application made you become interested in that event?" to understand which features of the application was able to influence the user? We predicted the multiuser aspect with notifications would be the greatest influence; and "How was the overall experience of the application?" to understand whether users would continue using the application for a prolonged time. 
 
-Note: by "friends", it is meant as friends/mutual followings on social media such as Instagram and Facebook. We tend to integrate the application with social media accounts, so that users can login and see friends on their social media account in UniJam. This was suggested, as users tend to exchange their main social media accounts when they become friends. 
+_Note: by "friends", it is meant as friends/mutual followings on social media such as Instagram and Facebook. We tend to integrate the application with social media accounts, so that users can login and see friends on their social media account in UniJam. This was suggested, as users tend to exchange their main social media accounts when they become friends. _
 
 ## List View Page
 The list view page of the application displays current or events happening today and upcoming events in a list format. 
@@ -30,6 +30,8 @@ Users have the option to be able to filter events depending on their interests, 
 ### Be notified when your friend books an event 
 When a user books a ticket by clicking on the blue button in the event details section which says "book a ticket", another user (presuming that it is their friend) will see a popup on the event saying "Your friend just booked a ticket!" (left image); and that user will be added to the attendees list when they click on the attendees section of the event details.
 
+_Note: this functionality only works for the "2023 Trade Show" event in the list view. _ 
+
 ![Screen Shot 2023-10-26 at 13 03 04](https://github.com/UQdeco3500/UniJam/assets/91102176/e2fd7a75-7998-44c7-a557-8d3ab8b526b1)
 
 ## Map View
@@ -39,7 +41,7 @@ The application retrieves the user's current location using the HTML geolocation
   
 The events are displayed on the map using custom markers, which the event poster image inside the landmark icon. Clicking on these markers will take users to the respective event details page, as it did in the list view page when the event image or name was clicked. User account icons are displayed surrounding the marker when there a friends of the user attending that particular event.  
 
-Note: In the proof of concept, the geolocation service may not work depending on browser and platform permissions.
+_Note: In the proof of concept, the geolocation service may not work depending on browser and platform permissions._
 
 * **See how populous the events are or are predicted to be**  
 
