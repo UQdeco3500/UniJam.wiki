@@ -11,6 +11,6 @@ The proof of concept prototype was developed in the form of a website, incorpora
 
 What we want to learn from the user evaluations of the proof of concept, is “to what extent does the application affect users’ involvement in campus events?” In order to answer this question, we need to find out what the user’s motivations would be to use the app, about the app features which make them interested in going to an event, and whether the app provides a positive experience for prolonged use. The method we have planned is a design walkthrough, to take users through the user journey and experience the different features. Post-testing interview questions will be asked to receive insights into the research question. 
 
-For further details about the application features implemented in the proof of concept, click [here](https://github.com/UQdeco3500/UniJam/wiki/The-Proof-of-Concept).
+For further details about the application features implemented in the proof of concept, refer to our [Proof of Concept page](https://github.com/UQdeco3500/UniJam/wiki/The-Proof-of-Concept).
 
 # Tradeshow
