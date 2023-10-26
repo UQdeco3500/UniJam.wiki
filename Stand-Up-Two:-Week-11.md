@@ -10,13 +10,40 @@ There will be two views - list and map; where the list view will display all the
 * Experience from other people → these may be reactions (emojis) that pop up on the map, and/or posts from the people who are there. → clicking on the location pop up brings up snap shots of the event from various attendees at the event.
 * Clicking on the location will show how many people have “checked-in” at the event (like FB’s check-in feature).
 
+# Persona & Scenario
+
+After we had the information Architectural discussed and finalised we had created a few personas to help better understand our target audience and also wrote up a scenario based on the persona to understand the problem space and user journey.
+
+Persona developed based off user research who may potentially use our app: 
+* User research showed that a lot of students are very active in their first year in campus involvement, but gradually get less active as they get busier and get used to the environment
+* These people go to events if they happen to know about it and catch their interest; or their friends invite them to go with them. 
+* They usually find out about events from social media or friends. 
+* Many users value convenience in terms of time and location, and seem to like events which give certain experiences such as fun activities, prizes, incentives
+* A lot of people also said that they often find out about events after it finishes, and they miss potentially fun and new experiences because they didn’t know about it earlier. 
+
+
+## Persona 1 
+
+![image](https://github.com/UQdeco3500/UniJam/assets/88083931/23107bce-394d-4829-9ee0-9945f396d203)
+
+## Persona 2
+
+![image](https://github.com/UQdeco3500/UniJam/assets/88083931/a247e783-73eb-4678-9f3b-0f272c4eeaeb)
+
+##Scenario
+
+Rachel, an ambitious PhD candidate and economics professor in her mid-30s at the University of Queensland, She usually spends most of the day either doing her research or teaching, which makes her daily routine saturated. In a world dominated by social media, she recognises she doesn't have much free time and likes to save it by keeping the use of social media very low. To keep herself productive, she likes to take a small break in between her work and explore different events and areas on campus. As she is not an active social media user, she relies on her colleagues for information about the events.
+
+Rachel knows that the University of Queensland (UQ) boasts a vast student population, with nearly 65,000 students. Considering this, she knows there is always something going on. She recently heard about the UQ Navi app and gave it a try. The UQ Navi app for her assistance, she filtered events by her interest in "Latin Food Feast." This led her to an event at the Ford Smith building, where the app indicated that 300 students were expected to attend. Attending the event proved fruitful, as she fostered valuable connections.
+
+Before wrapping up her day, Rachel checked the app once more and discovered an event hosted by the Asian community, a reflection of her own heritage. She seized this opportunity to further network, leaving UQ with positive connections and memorable interactions with its student body.
+
+
 # Prototype
 ## Low Fidelity Prototype (Paper Prototype)
 
 ### Brief
 The team had created a paper prototype of the application. The purpose of the low-fidelity user testing was to investigate the effectiveness of the application features, the application layout/design, and overall usability of the application; so that any changes to the features and/or design of the application can be changed for medium-fidelity prototyping. 
-
-
 
 ### Testing
 
@@ -171,7 +198,3 @@ functionality?
 ## Iteration two
 ### Testing
 ### Findings
-
-# Persona & Scenario
-
-# Appendix
