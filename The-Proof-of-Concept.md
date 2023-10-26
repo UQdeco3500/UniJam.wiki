@@ -35,7 +35,8 @@ When a user books a ticket by clicking on the blue button in the event details s
 ## Map View
 * **See events relative to on-campus location**  
 
-The application retrieves the user's current location using the HTML geolocation API. In addition to being able to see the whereabout of an event, When users are on campus, they are able to discover events relative to their location on-campus. 
+The application retrieves the user's current location using the HTML geolocation API. In addition to being able to see the whereabout of an event, When users are on campus, they are able to discover events relative to their location on-campus. The events are displayed on the map using custom markers, which the event poster image inside the landmark icon. Clicking on these markers will take users to the respective event details page, as it did in the list view page when the event image or name was clicked. User account icons are displayed surrounding the marker when there a friends of the user attending that particular event.  
+
 Note: In the proof of concept, the geolocation service may not work depending on browser and platform permissions.
 
 * **See how populous the events are or are predicted to be**  
