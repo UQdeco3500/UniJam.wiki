@@ -38,9 +38,9 @@ The concept is to provide a social and mobile solution for event exploration for
 
 ## Design Process
 
-Domain Exploration, Ideation, Low Fidelity Prototype --> [week 9 standup](https://github.com/UQdeco3500/UniJam/wiki/Stand-Up-One:-Week-9)
+Domain Exploration --> [week 9 standup](https://github.com/UQdeco3500/UniJam/wiki/Stand-Up-One:-Week-9)
 
-Medium Fidelity Prototype --> [week 11 standup](https://github.com/UQdeco3500/UniJam/wiki/Stand-Up-Two:-Week-11)
+Ideation, Low Fidelity Prototype, Medium Fidelity Prototype --> [week 11 standup](https://github.com/UQdeco3500/UniJam/wiki/Stand-Up-Two:-Week-11)
 
 Proof of Concept -->  [week 13 Trade Show ](https://github.com/UQdeco3500/UniJam/wiki/Tradeshow:-Week-13)
 
