@@ -14,7 +14,6 @@ What we want to learn from the user evaluations of the proof of concept, is “t
 For further details about the application features implemented in the proof of concept, refer to our [Proof of Concept page](https://github.com/UQdeco3500/UniJam/wiki/The-Proof-of-Concept).
 
 # Tradeshow
-![Screen Shot 2023-10-26 at 14 50 36](https://github.com/UQdeco3500/UniJam/assets/91102176/8274d1dc-99ef-4a6f-96e1-c4706fb48fd4)
-![Screen Shot 2023-10-26 at 14 50 54](https://github.com/UQdeco3500/UniJam/assets/91102176/b45b47b9-035f-40e3-b8b7-1c443dddb558)
+![tradeshow-collage](https://github.com/UQdeco3500/UniJam/assets/91102176/d1254e6c-6e42-43c3-951c-cc9612d48a3d)
 
 ## Proof of Concept User Evaluations
