@@ -33,11 +33,13 @@ When a user books a ticket by clicking on the blue button in the event details s
 ![Screen Shot 2023-10-26 at 13 03 04](https://github.com/UQdeco3500/UniJam/assets/91102176/e2fd7a75-7998-44c7-a557-8d3ab8b526b1)
 
 ## Map View
-*** See events relative to on-campus location**. 
+* See events relative to on-campus location. 
+
 The application retrieves the user's current location using the HTML geolocation API. In addition to being able to see the whereabout of an event, When users are on campus, they are able to discover events relative to their location on-campus. 
 Note: In the proof of concept, the geolocation service may not work depending on browser and platform permissions.
 
-*** See how populous the events are or are predicted to be**  
+* See how populous the events are or are predicted to be  
+
 Using the Heat Map Layer functionality in the Google Maps API, a heat map was created over the map to convey how "popular" an event is, or is predicted to be. This will allow users to be able to understand how populated the event is, which communicates aspects about the event such as being very popular, or being a quite event. 
 
 ![Screen Shot 2023-10-26 at 13 09 10](https://github.com/UQdeco3500/UniJam/assets/91102176/dbf48206-9c9b-474e-9108-3c67e9cfbf3f)
