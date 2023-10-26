@@ -1,3 +1,5 @@
+**RIO WILL DOOOO**
+
 # Introduction
 With the medium fidelity prototyping being completed in early week 11, development of the proof of concept had begun at this time too. Due to a late start, the amount of functionality and quality of the proof of concept prototype will be restricted; however, the team has decided develop a simple website (creating mobile phone frame on laptop screen) to imitate the application, with dummy data to represent the events nearby, form the heat map, and other users too. The team has decided that this will suffice to provide the intended experience of the application at the exhibit in week 13, and will work towards the completion of implementation. 
 
