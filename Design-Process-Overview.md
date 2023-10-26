@@ -10,6 +10,7 @@ Write summary of project
 
 Steps to use and deploy the prototype  (this is in the readme file)
 * link to the page where the prototype is explained. 
+* How the prototype can be deployed 
 
 ## Pre-Project Summary
 ### Initial Problem Space
