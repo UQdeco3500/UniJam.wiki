@@ -9,7 +9,7 @@ Write summary of project
 ## Proof of Concept 
 
 Steps to use and deploy the prototype  (this is in the readme file)
-* link to the page where the prototype is explained. 
+* https://github.com/UQdeco3500/UniJam#readme 
 * How the prototype can be deployed 
 
 ## Pre-Project Summary
