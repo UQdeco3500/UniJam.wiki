@@ -30,7 +30,7 @@ Users have the option to be able to filter events depending on their interests, 
 ### Be notified when your friend books an event 
 When a user books a ticket by clicking on the blue button in the event details section which says "book a ticket", another user (presuming that it is their friend) will see a popup on the event saying "Your friend just booked a ticket!" (left image); and that user will be added to the attendees list when they click on the attendees section of the event details.
 
-_Note: this functionality only works for the "2023 Trade Show" event in the list view. _ 
+_Note: this functionality only works for the "2023 Trade Show" event in the list view._
 
 ![Screen Shot 2023-10-26 at 13 03 04](https://github.com/UQdeco3500/UniJam/assets/91102176/e2fd7a75-7998-44c7-a557-8d3ab8b526b1)
 
