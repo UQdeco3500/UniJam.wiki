@@ -195,6 +195,10 @@ functionality?
 
 ### Results
 
+_Time on Task Table breakdown_
+ 
+![medium fidelity time on task data](https://github.com/UQdeco3500/UniJam/assets/88083931/f111645b-8bdf-4a23-9fad-94f10b1d32be)
+
 ### Analysis
 
 ## Iteration two
