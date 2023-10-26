@@ -1,11 +1,10 @@
-# Design Process Overview
+## Summary
+Write summary of project
 
 ## Conference poster & Promotional Material
 * Poster link
 * Flyer link
 * Exhibition picture
-
-
 
 ## Proof of Concept 
 
