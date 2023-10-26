@@ -1,6 +1,50 @@
 In light of the feedback received, we sought to verify the information with the intended audience. The decision was made to allocate additional effort towards the research phase, encompassing an expanded scope of literature reviews, observations, and interviews.
 
 # Literature Review
+_[Copy of the-effectiveness-of-social-media-marketing.pdf](https://github.com/UQdeco3500/UniJam/files/13171943/Copy.of.the-effectiveness-of-social-media-marketing.pdf)_
+
+* “Students may be overwhelmed with their diverse options for entertainment, extracurricular, and social activities on a college campus or they may simply be unaware of the recreation department offerings”.
+* Social media marketing = traditional print-based marketing + word-of-mouth
+    1. “generates electronic word-of-mouth, serves as an outlet for information dissemination, is easy to use, environmentally friendly, and cost-efficient”
+    2. Engaging with consumers 
+    3. Status updates which explain relevant information e.g. location, time, registration
+* “In campus recreation, special events are not a regular occurrence, suggesting generating awareness is a critical marketing goal.”
+* “Reed (2001) studied the perceptions of the availability of recreational physical activity facilities on a university campus and found students were not aware of a variety of different offerings that were available to them” → many students not aware of what is available to them. 
+* Emotional interest to participate. 
+* Awareness + interest != consumption
+* Exposure to Facebook status and messages did statistically significantly improve awareness; however did not actually increase awareness. → To achieve even higher awareness, more and constant updates may be necessary. 
+    1. Exposure to information is important to create awareness
+* Negative feelings towards repetitive messages, and could cause participants to become uninterested in event 
+    1. Too much exposure can reduce positive effect
+* Behavior and consumption is difficult to influence 
+    1. We do not want to attempt to force them to change their behaviour, we want to give them more opportunities through increased awareness and matched interest.
+
+_[Situation-Aware_Adaptive_Recommendation_to_Assist_Mobile_Users_in_a_Campus_Environment.pdf](https://github.com/UQdeco3500/UniJam/files/13171990/Situation-Aware_Adaptive_Recommendation_to_Assist_Mobile_Users_in_a_Campus_Environment.pdf)_
+
+* Show only information the user needs, since too much information can overload the user and she/he will find the system useless
+* Take into account the user context, and is aware of his/her localisation, activities and availability. 
+    1. Allows the system to be autonomous, and show information more relevant to the user on each situation. 
+* “...intelligent applications to assist users in a decision-making process where they want to choose one item among the potentially overwhelming set of alternative products or services.” 
+* “...give advice about products, information or services users might be interested in”
+* Don’t confuse user with too many recommendations
+* Recommendation based on user location, user profile (preferences, competences, interests) and one user agenda (activities, time interval, availability).
+* Map → user is always in the centre of the interface, and system shows nearby resources and relevant information
+* Not the intention to show the exact location, but the idea is to show the presence, the importance (or priority), and the relative position of relevant resources present in the environment, in relation to the current user location. 
+    1. Not necessary to show exact location if purpose is presence.
+* Colour coding to show availability 
+* Highlighting to draw users’ attention and avoid information overload.
+* Size of elements changing in relation to their relative distance → use can identify proximity of resource 
+* Autonomous system → user does not have to ask for information.
+
+_[3025453.3025642.pdf](https://github.com/UQdeco3500/UniJam/files/13172078/3025453.3025642.pdf)_
+
+* The research conducted a mixed methods study including interviews and a survey to understand how people experience events using Facebook Live, Periscope, and Snapchat Live Stories.
+* Four dimensions that make remote event viewing engaging were identified: immersion, immediacy, interaction, and sociality.
+* Both live streams and curated event content on Snapchat are immersive and immediate, but Snapchat Live Stories allow for quickly switching among different views of the event.
+* Live streams offer real-time interaction and sociality, while Snapchat Live Stories do not. However, the impact of interaction depends on comment volume, content, and the relationship between viewer and broadcaster.
+* Live stream viewers sometimes create impromptu groups to share the viewing experience, adding to sociality and engagement.
+* Videos of live events are recorded to relive the experience and share it with others, but they cannot fully replace the experience of being there in person.
+*Immersion, the feeling of "being there," is significantly associated with event viewing engagement.
 
 # Interviews
 As a part of the empathise phase, we conducted semi-structured interviews to gain insight into the motivations underlying individuals' utilisation of current technology for event exploration, as well as their rationales for participating in or abstaining from such events.
