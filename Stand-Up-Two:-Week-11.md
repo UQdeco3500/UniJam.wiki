@@ -199,8 +199,80 @@ _Time on Task Table breakdown_
  
 ![medium fidelity time on task data](https://github.com/UQdeco3500/UniJam/assets/88083931/f111645b-8bdf-4a23-9fad-94f10b1d32be)
 
+_Post Interview Responses_
+
+**P1** 
+* Was confused with the colour on the heat map
+* Took a long time in finding both the options map view and upcoming events
+* Suggested to have a Home button and repeated it multiple times
+* Have a header
+
+**P2**
+* Both P1 and P2 were looking for map view feature on top of the screen
+* Heat map feature is not visible
+
+**P3** 
+* It was hard to find the heat map feature
+* Liked the app and haven’t something like this particularly focusing on UQ
+* Heat map will be the reason to use the app
+
+**P4** 
+* The map view icon was not very visible.
+* Liked the heat map feature, he understood how it was going to help.
+* Liked the details pop up showing previous events.
+* Liked the map feature showing event locations.
+* Suggested that seeing people that have similar interests or background would be good.
+
+**P5**
+* Same as P4 said the map view should be more visible.
+* Liked the heat map feature of the upcoming events showing how popular the event was last time.
+* Did suggest that seeing people with similar interests as him could be broken down for him. Make it more personalised.
+
+**P6**
+* Initially unsure how to find an event on the heat map, was looking for a picture or some sort of label for the event on the heat map
+* Looking for just friends when viewing people who are going to the events
+* Wants to know more details about the events
+
+**P7**
+* Feels the same about heatmap as participant 6
+* Would like to have the picture of the event occurring on the heat map instead of the organising body
+* Feels like the date and time of the event to be more clear.
+* Not sure about the heat map that how it is beneficial
+
 ### Analysis
 
+* Add header and have a good layout of events.
+* Change the colour of heat map.
+* Make heat map default as people were finding it difficult to use.
+* Change the colour of footer.
+* Change the font colour of the application.
+* Share more details about the event.
+* See which events the friends are going to.
+
 ## Iteration two
-### Testing
-### Findings
+### Tasks
+
+
+### Methods
+* Observation
+* Time on task and think aloud
+* Post interview questions
+
+### Post Test Interview Questions
+1. How was your overall experience with the app?
+2. What aspects of the app did you find most appealing?
+3. Were you more likely to attend campus events or get involved in activities because of
+the app? Why or why not?
+4. Did you find it easy to navigate through the app and locate information about campus 
+events?  
+5. Were there any features or sections of the app that were confusing or challenging to 
+Use?
+6. Would a reminder notification feature prompt you to use the app more often?
+7. What improvements or enhancements would you suggest to make the app more 
+effective in promoting campus awareness and involvement? 
+8. Is there anything you particularly liked or disliked about the app's design or 
+functionality?
+
+### Results
+
+### Analysis
