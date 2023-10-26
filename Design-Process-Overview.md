@@ -1,9 +1,12 @@
 ## Summary
-Write summary of project
+UniJam is a UQ-based event information WebAPP targeting UQ students, allowing them to
+search nearby and upcoming events based on their interests. The concept is to provide a
+social and mobile solution for event exploration for UQ students by enhancing awareness
+and engagement
 
 ## Conference poster & Promotional Material
-* Poster link
-* Flyer link
+* [UniJam Poster.pdf](https://github.com/UQdeco3500/UniJam/files/13172614/UniJam.Poster.pdf)
+* [UniJam Flyer.pdf](https://github.com/UQdeco3500/UniJam/files/13172616/Red.and.Turquoise.Playful.Doodle.Creativity.Children.Trifold.Brochure.1.pdf)
 * Exhibition picture
 
 ## Proof of Concept 
