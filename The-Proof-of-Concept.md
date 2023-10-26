@@ -1,23 +1,46 @@
 ## Introduction
 The proof of concept was developed as a website application, where most functionalities are simulated using preset data. The events displayed in the application are all preset and hardcoded, using HTML and JavaScript. The map view page has been implemented using the Google Maps API, along with its Heat Map Layer functionality, and adding custom markers (which were created in Adobe Illustrator) using the Marker class to display preset events. A multiuser functionality has been implemented using Express, where a notification or pop up will appear on the event when a friend of the user books an event. This functionality is only functional for one specific event in this proof of concept, and is only implemented in the list view; however, is intended to be implemented in the map view too. 
 
-The purpose of the development of the proof of concept was to be able to provide users with a high quality user journey, which would closely represent how it would be used when the application is made into an actual product. From the evaluations conducted with the proof of concept, the team aimed to answer the question "to what extent does the application affect users' involvement in events?" In order to answer this question, the team conducted a design walkthrough of the user journey and post-testing interviews which asked questions such as: "which event were you most interested in?" and "What features of the application made you become interested in that event?" to understand which features of the application was able to influence the user? We predicted the multiuser aspect with notifications would be the greatest influence; and "How was the overall experience of the application?" to understand whether users would continue using the application for a prolonged time. 
+The purpose of the development of the proof of concept was to be able to provide users with a high quality user journey, which would closely represent how it would be used when the application is made into an actual product. From the evaluations conducted with the proof of concept, the team aimed to answer the question "to what extent does the application affect users' involvement in events?" In order to answer this question, we conducted a design walkthrough of the user journey and post-testing interviews which asked questions such as: "which event were you most interested in?" and "What features of the application made you become interested in that event?" to understand which features of the application was able to influence the user? We predicted the multiuser aspect with notifications would be the greatest influence; and "How was the overall experience of the application?" to understand whether users would continue using the application for a prolonged time. 
+
+Note: by "friends", it is meant as friends/mutual followings on social media such as Instagram and Facebook. We tend to integrate the application with social media accounts, so that users can login and see friends on their social media account in UniJam. This was suggested, as users tend to exchange their main social media accounts when they become friends. 
 
 ## List View Page
+The list view page of the application displays current or events happening today and upcoming events in a list format. 
+
 ### Explore events
+Users are able to toggle between "what's happening today" and "upcoming events" to display events based on whether they want to explore events happening today, or on another day. Users can scroll through the events, with information displayed including the event poster, the event name, the date, time and venue, and also see whether their friends are attending the event. 
+
 ![Screen Shot 2023-10-26 at 13 02 21](https://github.com/UQdeco3500/UniJam/assets/91102176/31f9638e-6aa3-4290-af6b-10d9b44511cc)
+
+By clicking on the image or the name of the event, users can open a screen displaying further information about the event. At the moment this includes photos from previous occurrences of the event, as a way of conveying the event atmosphere to the users; in addition to the administrative information about date, time, venue; and your friends who are attending the event. 
+
 ![Screen Shot 2023-10-26 at 13 02 45](https://github.com/UQdeco3500/UniJam/assets/91102176/54e3efbb-6a22-4071-890d-b90d6a52ce46)
 
-### Filter events based on your interest(s)
-![Screen Shot 2023-10-26 at 13 02 57](https://github.com/UQdeco3500/UniJam/assets/91102176/dddbb037-75de-4827-96ca-92274812468c)
-
 ### What events are your friends attending?
+When users click on the attendee icons displayed in the event information box or in the pop up of event details, as in the previous screen shots, it brings up a screen displaying a list of all attendees (left image) since not all can be displayed on the event details screen. Furthermore, clicking on a particular user will display all the events that the user is or is going to attend (right image), so users can track their friends' activities.
+
 ![Screen Shot 2023-10-26 at 13 02 30](https://github.com/UQdeco3500/UniJam/assets/91102176/4d77e6ac-1e1b-44b3-99cd-de643929669a)
 
+### Filter events based on your interests
+Users have the option to be able to filter events depending on their interests, by pressing on the filter icon in the top-left corner of the screen. For the proof-of-concept, there are only three preset event data ("What's on Today") and the filtering only works for the "Art", "Culture" and "Educational" interests, and only works for the "What's On Today" events.
+
+![Screen Shot 2023-10-26 at 13 02 57](https://github.com/UQdeco3500/UniJam/assets/91102176/dddbb037-75de-4827-96ca-92274812468c)
+
 ### Be notified when your friend books an event 
+When a user books a ticket by clicking on the blue button in the event details section which says "book a ticket", another user (presuming that it is their friend) will see a popup on the event saying "Your friend just booked a ticket!" (left image); and that user will be added to the attendees list when they click on the attendees section of the event details.
+
 ![Screen Shot 2023-10-26 at 13 03 04](https://github.com/UQdeco3500/UniJam/assets/91102176/e2fd7a75-7998-44c7-a557-8d3ab8b526b1)
 
 ## Map View
+* See events relative to on-campus location
+The application retrieves the user's current location using the HTML geolocation API. In addition to being able to see the whereabout of an event, When users are on campus, they are able to discover events relative to their location on-campus. 
+Note: In the proof of concept, the geolocation service may not work depending on browser and platform permissions.
+
+* See how populous the events are or are predicted to be
+Using the Heat Map Layer functionality in the Google Maps API, a heat map was created over the map to convey how "popular" an event is, or is predicted to be. This will allow users to be able to understand how populated the event is, which communicates aspects about the event such as being very popular, or being a quite event. 
+
 ![Screen Shot 2023-10-26 at 13 09 10](https://github.com/UQdeco3500/UniJam/assets/91102176/dbf48206-9c9b-474e-9108-3c67e9cfbf3f)
+
 
 
