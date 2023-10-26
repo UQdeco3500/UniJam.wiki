@@ -17,3 +17,37 @@ For further details about the application features implemented in the proof of c
 ![tradeshow-collage](https://github.com/UQdeco3500/UniJam/assets/91102176/d1254e6c-6e42-43c3-951c-cc9612d48a3d)
 
 ## Proof of Concept User Evaluations
+
+We tested the Proof of Concept with 7 people. Most of the users were able to follow the user journey. The most liked feature was the Heat Map in the application. “You should actually sell this to UQ”, “Now, I wouldn’t be missing on any of the events, it is very useful”. 
+Expressions/Human Values:-
+Everyone seemed excited and happy. After receiving the notification about the event that their friends are attending. All of them agreed that the notification had influenced them to look at the details of the events. The UI was easy to follow through. The eighth user mentioned that he usually used to ask his friends to send a link of the event he’s attending on Instagram. He really liked the fact that now he can just view the events his friends are attending without even messaging them. Notification about a friend attending an event helped the user to view/select an event, even though they had different Preferences.
+
+**User Tasks (User Journey for Design Walkthrough)**:  
+
+1. Filter events by preferences
+2. Explore different events in the list view and then map view
+3. Find the most populated event.  (Map view-heat map)
+4. Find the event which your friends are going to. (List view - notificaiton)
+5. Find the list of your friends who are going to that event. (List view - attendee list)
+6. Click on the event for more information.(List view - event pop up)
+7. Check out what other events one of your friend is going to.
+8. Book the event that your friend booked, and see that you are added to the attendees of that event on your friend’s screen. (List view - real-time notification)
+
+
+Improvement required for the user journey steps 4-6. The users were confused when we asked them to walk through steps 4-6 and jump back and forth between map and list views.  They feel overwhelmed in finding the attendee list, and most of them go back to the map view and click the avatar on the map. 
+
+The frequent question among participants was: what questions do you want to ask during the evaluation? The justification of what’s the difference between Facebook and our idea was we trying to keep personal privacy, and individuals' personal information and activity traces would only be revealed to their friends.
+1. How do you feel about the user journey?
+2. What feature do you like the most?
+3. Do you have any suggestion or improvement?
+4. Do you find notification features would affect you to book the event?
+
+
+User: This app looks legit. I would like to events sorted out by Groups (like Engineering Group,etc) 
+Another User: Feels familiar, easy to follow and go throw. 
+They both really liked the HeatMap feature. The notification will influence them to book the events. They both suggested a PUSH notification feature.
+The events list that their friends are going to
+“Heat map view are nice, show them the real-time popular event.”(Intuitive)
+“It would make my life easier, bc i always want to know where my friends are going.” 
+Notificant to be more specific
+“The app is really neat”
