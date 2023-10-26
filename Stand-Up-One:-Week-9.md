@@ -36,7 +36,7 @@ _[Situation-Aware_Adaptive_Recommendation_to_Assist_Mobile_Users_in_a_Campus_Env
 * Size of elements changing in relation to their relative distance → use can identify proximity of resource 
 * Autonomous system → user does not have to ask for information.
 
-_[3025453.3025642.pdf](https://github.com/UQdeco3500/UniJam/files/13172078/3025453.3025642.pdf)_
+_[What Makes Live Events Engaging on Facebook Live, Periscope, and Snapchat.pdf](https://github.com/UQdeco3500/UniJam/files/13172078/3025453.3025642.pdf)_
 
 * The research conducted a mixed methods study including interviews and a survey to understand how people experience events using Facebook Live, Periscope, and Snapchat Live Stories.
 * Four dimensions that make remote event viewing engaging were identified: immersion, immediacy, interaction, and sociality.
