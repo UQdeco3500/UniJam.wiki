@@ -162,7 +162,9 @@ It would be good to be able to see the heat map from the get go, and have the op
 Our project is about an application which will make users aware of what is happening on campus. We want to increase opportunities for users to experience events on-campus and have greater involvement in campus activities. Through this testing, we want to find out the efficacy of the experience our concept and app features provide, in achieving our project goals.
 
 ## Iteration One 
- 
+
+![medium fidelity](https://github.com/UQdeco3500/UniJam/assets/88083931/10cd0f3d-a566-401a-885e-0ba5bb08b6e0)
+
 To test the prototype we would like you to finish the tasks below. In the end we will have a short feedback interview to evaluate your experience.
 
 ### Tasks
