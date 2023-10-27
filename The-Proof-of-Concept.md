@@ -5,6 +5,18 @@ The purpose of the development of the proof of concept was to be able to provide
 
 _Note: by "friends", it is meant as friends/mutual followings on social media such as Instagram and Facebook. We tend to integrate the application with social media accounts, so that users can login and see friends on their social media account in UniJam. This was suggested, as users tend to exchange their main social media accounts when they become friends._
 
+## How to run the web app 
+1. Prepare a mobile device and a computer. Make sure they are connected on the same network (to experience the real-time multi-user functionality, prepare two mobile devices connected on the same network as the computer).
+2. Download the "UniJam Final" folder onto your computer.
+3. Open the folder in Visual Studio Code.
+4. Open the terminal and run: node server.js
+5. Open your network settings on your computer and retrieve the IPv4 address (local IP address not public)
+   https://www.avg.com/en/signal/find-ip-address
+6. Go to your terminal and locate the log "listening on *:" followed by a number. This is the port number.
+7. On your mobile device, open a web browser and type in the IP address retrieved in 5, followed by a colon and the port number from 6.
+   "[IP address]:[port number]"
+8. You have successfully run the web app! Thank you so much for taking time to set up the environment.
+
 ## List View Page
 The list view page of the application displays current or events happening today and upcoming events in a list format. 
 
