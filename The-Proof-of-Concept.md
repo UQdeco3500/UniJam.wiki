@@ -23,7 +23,7 @@ When users click on the attendee icons displayed in the event information box or
 ![Screen Shot 2023-10-26 at 13 02 30](https://github.com/UQdeco3500/UniJam/assets/91102176/4d77e6ac-1e1b-44b3-99cd-de643929669a)
 
 ### Filter events based on your interests
-Users have the option to be able to filter events depending on their interests, by pressing on the filter icon in the top-left corner of the screen. For the proof-of-concept, there are only three preset event data ("What's on Today") and the filtering only works for the "Art", "Culture" and "Educational" interests, and only works for the "What's On Today" events.
+Users have the option to be able to filter events depending on their interests, by pressing on the filter icon in the top-left corner of the screen. For the proof-of-concept, there are only three preset event data ("What's on Today"), and the filtering only works for the "Art", "Culture" and "Educational" interests, and only works for the "What's On Today" events.
 
 ![Screen Shot 2023-10-26 at 13 02 57](https://github.com/UQdeco3500/UniJam/assets/91102176/dddbb037-75de-4827-96ca-92274812468c)
 
@@ -35,31 +35,39 @@ _Note: this functionality only works for the "2023 Trade Show" event in the list
 ![Screen Shot 2023-10-26 at 13 03 04](https://github.com/UQdeco3500/UniJam/assets/91102176/e2fd7a75-7998-44c7-a557-8d3ab8b526b1)
 
 ## Map View
+* **Using a location framework in Our Web Application** 
+
+The web application integrates Google Maps, developed by Google Inc., to provide users with an immersive and efficient location-based experience. By incorporating the various features of Google Maps, we were able to create upon the existing framework functionality and offer our users useful mapping tools:
+
+We placed our markers through Google's mapping infrastructure to highlight key locations and provide detailed information with interactive pop-up event windows.
+
+Also, we transformed location details into geographical coordinates using Google Maps' geocoding services. We applied them on the map into a javascript function to dynamically place the event information on the intended location.
+
 * **See events relative to on-campus location**  
 
-The application retrieves the user's current location using the HTML geolocation API. In addition to being able to see the whereabout of an event, When users are on campus, they are able to discover events relative to their location on-campus.  
-  
-The events are displayed on the map using custom markers, which the event poster image inside the landmark icon. Clicking on these markers will take users to the respective event details page, as it did in the list view page when the event image or name was clicked. User account icons are displayed surrounding the marker when there a friends of the user attending that particular event.  
+The application retrieves the user's current location using the HTML geolocation API. In addition to being able to see the whereabouts of an event, When users are on campus, they are able to discover events relative to their location on-campus.
+
+The events are displayed on the map using custom markers, which is the event poster image inside the landmark icon. Clicking on these markers will take users to the respective event details page, as it did in the list view page when the event image or name was clicked. User account icons are displayed surrounding the marker when there are friends of the user attending that particular event.  
 
 _Note: In the proof of concept, the geolocation service may not work depending on browser and platform permissions._
 
 * **See how populous the events are or are predicted to be**  
 
-Using the Heat Map Layer functionality in the Google Maps API, a heat map was created over the map to convey how "popular" an event is, or is predicted to be. This will allow users to be able to understand how populated the event is, which communicates aspects about the event such as being very popular, or being a quite event. 
+Using the Heat Map Layer functionality in the Google Maps API, a heat map was created over the map to convey how "popular" an event is, or is predicted to be. This will allow users to be able to understand how populated the event is, which communicates aspects about the event, such as being very popular or being a quiet event. 
 
 ![Screen Shot 2023-10-26 at 13 09 10](https://github.com/UQdeco3500/UniJam/assets/91102176/dbf48206-9c9b-474e-9108-3c67e9cfbf3f)
 
-We tested the Proof of Concept with 7 people. Most of the users were able to follow the user journey. The most liked feature was the Heat Map in the application. “You should actually sell this to UQ”, “Now, I wouldn’t be missing on any of the events, it is very useful”.   
+We tested the Proof of Concept with 7 people. Most of the users were able to follow the user journey. The most liked feature was the Heat Map in the application. “You should actually sell this to UQ.”, “Now, I wouldn’t be missing on any of the events, it is very useful”.   
 
 Expressions/Human Values:
 Everyone seemed excited and happy. After receiving the notification about the event that their friends are attending. All of them agreed that the notification had influenced them to look at the details of the events. The UI was easy to follow through. The eighth user mentioned that he usually used to ask his friends to send a link of the event he’s attending on Instagram. He really liked the fact that now he can just view the events his friends are attending without even messaging them. Notification about a friend attending an event helped the user to view/select an event, even though they had different Preferences.
 
 Improvement required for the user journey steps 4-6. The users were confused when we asked them to walk through steps 4-6 and jump back and forth between map and list views.  They feel overwhelmed in finding the attendee list, and most of them go back to the map view and click the avatar on the map. 
 
-The frequent question among participants was: what questions do you want to ask during the evaluation? The justification of what’s the difference between Facebook and our idea was we trying to keep personal privacy, and individuals' personal information and activity traces would only be revealed to their friends.
+The frequent question among participants was: what questions do you want to ask during the evaluation? The justification of what’s the difference between Facebook and our idea was that we were trying to keep personal privacy, and individual's personal information and activity traces would only be revealed to their friends.
 1. How do you feel about the user journey?
 2. What feature do you like the most?
-3. Do you have any suggestion or improvement?
+3. Do you have any suggestions or improvements?
 4. Do you find notification features would affect you to book the event?
 
 
