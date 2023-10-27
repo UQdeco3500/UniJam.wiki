@@ -1,6 +1,5 @@
 # Ideation Methods
 
-## Brainstorming 
 ## Information Architectural
 
 ![image](https://github.com/UQdeco3500/UniJam2/assets/88083931/b42c888e-8d94-43aa-949f-2746424cd729)
