@@ -64,8 +64,8 @@ As a part of the empathise phase, we conducted semi-structured interviews to gai
 
 # Observation
 
-Date of Observation: September 9 to September 15, 2023
-Location: UQ St. Lucia Campus
+**Date of Observation: September 9 to September 15, 2023**
+**Location: UQ St. Lucia Campus**
 
 * Event overview: The Arts and Culture Week was a week-long event featuring multiple arts and cultural activities, workshops, and performances.
 
