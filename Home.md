@@ -9,7 +9,7 @@ In this Wiki you will see the design process overview and the design process det
 
 Meet the team
 
-(image)
+![Screenshot 2023-10-27 at 11.40.39 am.png](https://github.com/UQdeco3500/UniJam/blob/df68147f84b7595f298df60fd60e82f07bb3f532/Screenshot%202023-10-27%20at%2011.40.39%20am.png)
 
 
 
