@@ -1,8 +1,6 @@
 ## Summary
-UniJam is a UQ-based event information WebAPP targeting UQ students, allowing them to
-search nearby and upcoming events based on their interests. The concept is to provide a
-social and mobile solution for event exploration for UQ students by enhancing awareness
-and engagement
+UniJam is a UQ-based event information WebAPP designed specifically for University of Queensland (UQ) students to enhance their campus experience, allowing them to search nearby and upcoming events based on their interests. It provides event information, encourages social connections, and provides insights into event popularity via a dynamic heat map. UNIJAM improves campus engagement by focusing on UQ's on-campus events and enhancing awareness. This allows students to stay informed, connected, and involved in their university community.
+
 
 ## Conference poster & Promotional Material
 * [UniJam Poster.pdf](https://github.com/UQdeco3500/UniJam/files/13172614/UniJam.Poster.pdf)
