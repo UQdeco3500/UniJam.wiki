@@ -248,31 +248,3 @@ _Post Interview Responses_
 * Change the font colour of the application.
 * Share more details about the event.
 * See which events the friends are going to.
-
-## Iteration two
-### Tasks
-
-
-### Methods
-* Observation
-* Time on task and think aloud
-* Post interview questions
-
-### Post Test Interview Questions
-1. How was your overall experience with the app?
-2. What aspects of the app did you find most appealing?
-3. Were you more likely to attend campus events or get involved in activities because of
-the app? Why or why not?
-4. Did you find it easy to navigate through the app and locate information about campus 
-events?  
-5. Were there any features or sections of the app that were confusing or challenging to 
-Use?
-6. Would a reminder notification feature prompt you to use the app more often?
-7. What improvements or enhancements would you suggest to make the app more 
-effective in promoting campus awareness and involvement? 
-8. Is there anything you particularly liked or disliked about the app's design or 
-functionality?
-
-### Results
-
-### Analysis
