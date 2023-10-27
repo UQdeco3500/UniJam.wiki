@@ -64,6 +64,17 @@ As a part of the empathise phase, we conducted semi-structured interviews to gai
 
 # Observation
 
+Date of Observation: September 9 to September 15, 2023
+Location: UQ St. Lucia Campus
+
+* Event overview: The Arts and Culture Week was a week-long event featuring multiple arts and cultural activities, workshops, and performances.
+
+* Parallel Events: Throughout the week, there were multiple events happening simultaneously at different locations on campus, particularly at Grassy Knoll, Holt Room, and Union Complex. These events typically started at 10 a.m. and concluded around 3 p.m.
+
+* Experience: Despite social media stories and posters, many students were still found to be confused. Attendees weren't sure where to go or when because events were scheduled simultaneously at different locations. A large number of students were observed asking questions about event information, locations, and schedules by approaching the Union reception or approaching event volunteers.
+
+* Peak Day: On September 14, multiple art workshops were scheduled along with other events, which was the primary cause of this. Some students stated that they were unable to register for the workshop because they were not given enough information about how to register and where the workshop would be held.
+
 # Cultural Probe
 Discussion about the results:
 
