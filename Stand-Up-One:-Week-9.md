@@ -75,6 +75,8 @@ As a part of the empathise phase, we conducted semi-structured interviews to gai
 
 * Peak Day: On September 14, multiple art workshops were scheduled along with other events, which was the primary cause of this. Some students stated that they were unable to register for the workshop because they were not given enough information about how to register and where the workshop would be held.
 
+![](https://github.com/UQdeco3500/UniJam/blob/324a0ef162f0edfad19c37c76c9ace9d5bc2a7a7/WhatsApp%20Image%202023-10-27%20at%2012.05.09%20PM.jpeg#w50)
+
 # Cultural Probe
 Discussion about the results:
 
