@@ -5,7 +5,6 @@ UniJam is a UQ-based event information WebAPP designed specifically for Universi
 ## Conference poster & Promotional Material
 * [UniJam Poster.pdf](https://github.com/UQdeco3500/UniJam/files/13172614/UniJam.Poster.pdf)
 * [UniJam Flyer.pdf](https://github.com/UQdeco3500/UniJam/files/13172616/Red.and.Turquoise.Playful.Doodle.Creativity.Children.Trifold.Brochure.1.pdf)
-* Exhibition picture
 
 ## Proof of Concept 
 
