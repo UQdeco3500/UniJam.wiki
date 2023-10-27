@@ -1,5 +1,16 @@
 # Ideation Methods
 
+## Brainstorming
+
+Application Features
+* Nearby events
+* Attendees
+* Upcoming events, including what's on today
+* Experience from other people
+* Find events based on interest
+![](https://github.com/UQdeco3500/UniJam/blob/c6d46190854dfea50b0cfb9768f20346ca95648d/Screenshot%202023-10-27%20at%201.58.36%20pm.png)
+
+
 ## Information Architectural
 
 ![image](https://github.com/UQdeco3500/UniJam2/assets/88083931/b42c888e-8d94-43aa-949f-2746424cd729)
